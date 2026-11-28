@@ -4,7 +4,7 @@
 <p align="center">
   <a href="https://www.hasanbacha.com">Website</a> •
   <a href="https://www.linkedin.com/in/hassanbacha/">LinkedIn</a> • 
-  <a href="mailto:[your email]">Email</a> •
+  <a href="mailto:hasanbasha1997@hotmail.com">Email</a> •
   <a href="#featured-projects">Projects</a>
 </p>
 
