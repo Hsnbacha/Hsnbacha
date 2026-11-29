@@ -22,7 +22,7 @@ I'm a penetration tester in training, currently preparing for the **OSCP**. I bu
 
 | Project | What it covers |
 |---|---|
-| [AD Attack Path Assessment](https://github.com/Hsnbacha/ad-attack-path-assessment) | [] |
+| [AD Attack Path Assessment](https://github.com/Hsnbacha/ad-attack-path) | [] |
 | [Web/API Pentest Report](https://github.com/Hsnbacha/web-api-pentest-report-crapi) | [] |
 | [Windows/Linux Privesc Write-ups](https://github.com/Hsnbacha/windows-linux-privesc-writeups) | [] |
 
